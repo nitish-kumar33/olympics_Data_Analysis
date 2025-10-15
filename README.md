@@ -65,6 +65,3 @@ The goal is to explore medal distribution trends, gender participation, and coun
 *Data Analyst | SQL & Power BI Developer*
 
 ---
-
-Would you like me to make this **README.md downloadable** (formatted Markdown file ready to upload to GitHub)?
-I can also include **badges (PostgreSQL | Power BI | Data Analytics)** and a **dashboard preview image section** to make it look like a portfolio project.
